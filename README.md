@@ -1,5 +1,6 @@
-# 💫 About Me:
-Hi! I'm Sahil Kori, a second-year B.Sc. Data Science student at SIWS College, Mumbai, passionate about Artificial Intelligence, Machine Learning, and software development. I'm currently working on projects like SportScan AI and RetinaExplain-AI, exploring innovative ways to solve real-world problems using AI. I'm continuously learning new technologies, improving my technical skills, and looking for opportunities to collaborate on AI/ML and Data Science projects. Apart from technology, I enjoy sketching, creative design, and fitness. I'm always excited to learn, build, and grow as a technology enthusiast!
+# Sahil Kori
+
+Hi! I'm **Sahil Kori** ([@kunalkori2010-lang](https://github.com/kunalkori2010-lang)), a second-year B.Sc. Data Science student at SIWS College, Mumbai, passionate about Artificial Intelligence, Machine Learning, and software development. I'm currently working on projects like SportScan AI and RetinaExplain-AI, exploring innovative ways to solve real-world problems using AI. I'm continuously learning new technologies, improving my technical skills, and looking for opportunities to collaborate on AI/ML and Data Science projects. Apart from technology, I enjoy sketching, creative design, and fitness. I'm always excited to learn, build, and grow as a technology enthusiast!
 
 
 ## 🌐 Socials:
