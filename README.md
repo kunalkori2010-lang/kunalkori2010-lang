@@ -1,5 +1,5 @@
 SAHIL KORI — AI & SOFTWARE DEVELOPER
-<div align="center">
+<div align="center" style="background: radial-gradient(circle at top, #0a0a0a 0%, #020403 60%); padding: 40px 20px; border-radius: 16px; border: 1px solid #00FF66; box-shadow: 0 0 24px rgba(0,255,102,0.15);">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020403,50:062416,100:020403&height=210&section=header&text=%3E_%20SAHIL%20KORI&fontSize=58&fontColor=00FF66&animation=twinkling&fontAlignY=40&desc=DATA%20SCIENCE%20%7C%20AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=68&descSize=14&descColor=00D9FF" width="100%"/>
 
@@ -10,6 +10,16 @@ SAHIL KORI — AI & SOFTWARE DEVELOPER
 <img src="https://komarev.com/ghpvc/?username=kunalkori2010-lang&label=PROFILE+VISITS&color=00ff66&style=for-the-badge&labelColor=050505"/>
 <img src="https://img.shields.io/github/followers/kunalkori2010-lang?label=FOLLOWERS&style=for-the-badge&color=00d9ff&labelColor=050505"/>
 <img src="https://img.shields.io/github/stars/kunalkori2010-lang?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=00ff66&labelColor=050505"/>
+
+<br/><br/>
+
+<a href="https://github.com/kunalkori2010-lang/RetinaExplain-AI">
+<img src="https://img.shields.io/badge/RETINAEXPLAIN_AI-VIEW_PROJECT-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<a href="https://github.com/kunalkori2010-lang/sport-scan-ai">
+<img src="https://img.shields.io/badge/SPORT_SCAN_AI-VIEW_PROJECT-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </div>
 
