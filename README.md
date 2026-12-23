@@ -13,7 +13,6 @@ SAHIL KORI — AI & SOFTWARE DEVELOPER
 
 </div>
 
-01 // SYSTEM_IDENTITY
 ┌──[ SAHIL@DEVELOPER ]──[ ~/profile ]
 │
 ├── $ whoami
@@ -40,7 +39,6 @@ I'm a Data Science student interested in turning ideas into useful software. I e
 
 My approach: Learn deeply. Build thoughtfully. Improve continuously.
 
-02 // TECH_STACK
 <div align="center">
 
 LANGUAGES & WEB
@@ -55,7 +53,6 @@ DATA, AI & DEVELOPMENT TOOLS
 
 Technologies shown represent tools and areas I work with or explore. My skills are continuously evolving.
 
-03 // FEATURED_PROJECTS
 <div align="center">
 
 <a href="https://github.com/kunalkori2010-lang/RetinaExplain-AI"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalkori2010-lang&repo=RetinaExplain-AI&theme=chartreuse-dark&hide_border=true&bg_color=050A07"/> </a>
@@ -93,8 +90,6 @@ KONNECTA	Messaging and social communication platform.	Web Development
 <div align="center">
 > 3D CONTRIBUTION TERRAIN
 <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D green GitHub contribution landscape"/>
-> ANIMATED 3D CONTRIBUTION WORLD
-<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D contribution graph"/>
 
 </div>
 
@@ -104,30 +99,6 @@ KONNECTA	Messaging and social communication platform.	Web Development
 <picture>   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake-dark.svg"/>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake.svg"/>   <img src="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/> </picture>
 
 </div>
-
-08 // DEVELOPER_MINDSET
-class Developer:
-
-    def __init__(self):
-        self.name = "Sahil Kori"
-        self.field = "Data Science"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Computer Vision",
-            "Software Development"
-        ]
-        self.mode = "CONTINUOUS_LEARNING"
-
-    def mission(self):
-        return "Turn ideas into meaningful technology."
-
-    def status(self):
-        return "LEARN. BUILD. IMPROVE."
-
-
-me = Developer()
-print(me.mission())
 
 09 // CONNECT_PROTOCOL
 <div align="center">
