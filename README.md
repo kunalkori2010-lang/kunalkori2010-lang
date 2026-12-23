@@ -1,5 +1,5 @@
 SAHIL KORI — AI & SOFTWARE DEVELOPER
-<div align="center" style="background: radial-gradient(circle at top, #0a0a0a 0%, #020403 60%); padding: 40px 20px; border-radius: 16px; border: 1px solid #00FF66; box-shadow: 0 0 24px rgba(0,255,102,0.15);">
+<div align="center" style="background: radial-gradient(circle at top, #0b0b0b 0%, #020403 50%, #000000 100%); padding: 50px 20px 30px 20px; border-radius: 16px; border: 1px solid #00FF66; box-shadow: 0 0 40px rgba(0,255,102,0.25), inset 0 0 20px rgba(0,255,102,0.05);">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020403,50:062416,100:020403&height=210&section=header&text=%3E_%20SAHIL%20KORI&fontSize=58&fontColor=00FF66&animation=twinkling&fontAlignY=40&desc=DATA%20SCIENCE%20%7C%20AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=68&descSize=14&descColor=00D9FF" width="100%"/>
 
@@ -23,28 +23,10 @@ SAHIL KORI — AI & SOFTWARE DEVELOPER
 
 </div>
 
-┌──[ SAHIL@DEVELOPER ]──[ ~/profile ]
-│
-├── $ whoami
-│   Sahil Kori
-│
-├── $ education
-│   B.Sc. Data Science — Second Year
-│   SIWS College, Mumbai
-│
-├── $ primary_interests
-│   Artificial Intelligence
-│   Machine Learning
-│   Data Science
-│   Software Development
-│
-├── $ currently_building
-│   AI-powered applications
-│   Computer vision projects
-│   Modern web experiences
-│
-└── $ system_status
-    [ LEARNING ] [ BUILDING ] [ IMPROVING ]
+**Education:** B.Sc. Data Science — Second Year, SIWS College, Mumbai  
+**Interests:** Artificial Intelligence · Machine Learning · Data Science · Software Development  
+**Currently Building:** AI-powered applications · Computer vision projects · Modern web experiences  
+
 I'm a Data Science student interested in turning ideas into useful software. I enjoy exploring AI, machine learning, computer vision and modern web development while building projects that solve practical problems.
 
 My approach: Learn deeply. Build thoughtfully. Improve continuously.
