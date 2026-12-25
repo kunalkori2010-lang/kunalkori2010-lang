@@ -1,5 +1,5 @@
 SAHIL KORI — AI & SOFTWARE DEVELOPER
-<div align="center" style="background: radial-gradient(circle at top, #0b0b0b 0%, #020403 50%, #000000 100%); padding: 50px 20px 30px 20px; border-radius: 16px; border: 1px solid #00FF66; box-shadow: 0 0 40px rgba(0,255,102,0.25), inset 0 0 20px rgba(0,255,102,0.05);">
+<div align="center" style="background: radial-gradient(circle at top, #0b0b0b 0%, #020403 50%, #000000 100%); padding: 60px 20px 40px 20px; border-radius: 20px; border: 1px solid #00FF66; box-shadow: 0 0 50px rgba(0,255,102,0.3), inset 0 0 30px rgba(0,255,102,0.1);">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020403,50:062416,100:020403&height=210&section=header&text=%3E_%20SAHIL%20KORI&fontSize=58&fontColor=00FF66&animation=twinkling&fontAlignY=40&desc=DATA%20SCIENCE%20%7C%20AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=68&descSize=14&descColor=00D9FF" width="100%"/>
 
@@ -47,11 +47,17 @@ Technologies shown represent tools and areas I work with or explore. My skills a
 
 <div align="center">
 
-<a href="https://github.com/kunalkori2010-lang/RetinaExplain-AI"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalkori2010-lang&repo=RetinaExplain-AI&theme=chartreuse-dark&hide_border=true&bg_color=050A07"/> </a>
+<a href="https://github.com/kunalkori2010-lang/RetinaExplain-AI">
+<img src="https://img.shields.io/badge/RETINAEXPLAIN_AI-EXPLAINABLE_AI-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-<a href="https://github.com/kunalkori2010-lang/sport-scan-ai"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalkori2010-lang&repo=sport-scan-ai&theme=chartreuse-dark&hide_border=true&bg_color=050A07"/> </a>
+<a href="https://github.com/kunalkori2010-lang/sport-scan-ai">
+<img src="https://img.shields.io/badge/SPORT_SCAN_AI-SPORTS_ANALYTICS-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-<a href="https://github.com/kunalkori2010-lang/KONNECTA"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=kunalkori2010-lang&repo=KONNECTA&theme=chartreuse-dark&hide_border=true&bg_color=050A07"/> </a>
+<a href="https://github.com/kunalkori2010-lang/KONNECTA">
+<img src="https://img.shields.io/badge/KONNECTA-MESSAGING_PLATFORM-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 </div>
 > PROJECT_DIRECTORY
@@ -60,39 +66,38 @@ RetinaExplain-AI	Explainable AI project for diabetic retinopathy screening.	AI �
 SportScan AI	Sports analytics and athlete dashboard project.	AI · Data · Web
 KONNECTA	Messaging and social communication platform.	Web Development
 
-04 // CURRENT_EXPLORATION
+CURRENT_EXPLORATION
 [01] MACHINE_LEARNING       -> Models, evaluation & prediction
 [02] COMPUTER_VISION        -> Image analysis & visual AI
 [03] DATA_SCIENCE           -> Data analysis & insights
 [04] WEB_DEVELOPMENT        -> Modern interactive applications
 [05] SOFTWARE_ENGINEERING   -> Clean code & practical solutions
 
-05 // GITHUB_TELEMETRY
+GITHUB_TELEMETRY
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kunalkori2010-lang&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050A07&title_color=00FF66&icon_color=00D9FF&text_color=C9D1D9"/>
+<img width="49%" src="https://img.shields.io/badge/REPOS-03-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
+<img width="49%" src="https://img.shields.io/badge/FOLLOWERS-GROWING-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=kunalkori2010-lang&theme=chartreuse-dark&hide_border=true&background=050A07&ring=00FF66&fire=00D9FF&currStreakLabel=00FF66"/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalkori2010-lang&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050A07&title_color=00FF66&text_color=C9D1D9"/>
+<img width="65%" src="https://img.shields.io/badge/LANGUAGES-Python_Java_JS-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
 
 </div>
 
-06 // 3D_DEVELOPER_LANDSCAPE
+3D_DEVELOPER_LANDSCAPE
 <div align="center">
 > 3D CONTRIBUTION TERRAIN
 <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D green GitHub contribution landscape"/>
 
 </div>
 
-07 // CONTRIBUTION_MATRIX
+CONTRIBUTION_MATRIX
 <div align="center">
 
 <picture>   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake-dark.svg"/>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake.svg"/>   <img src="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/> </picture>
 
 </div>
 
-09 // CONNECT_PROTOCOL
+CONNECT_PROTOCOL
 <div align="center">
 
 HAVE AN INTERESTING PROJECT IDEA?
@@ -111,8 +116,8 @@ I'm interested in learning, building projects, and collaborating on meaningful t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020403,50:07351D,100:020403&height=110&section=footer"/>
 
-[ END OF TRANSMISSION ]
+> SIGNAL TERMINATED // SYSTEM OFFLINE // RECONNECTING...
 
-SYSTEM STATUS: ONLINE // KEEP BUILDING
+</div>
 
 </div>
