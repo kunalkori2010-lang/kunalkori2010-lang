@@ -116,16 +116,8 @@ I'm interested in learning, building projects, and collaborating on meaningful t
 
 <div style="position: relative; height: 160px; display: flex; align-items: center; justify-content: center;">
   <img src="https://capsule-render.vercel.app/api?type=waving2&color=0:000000,30:00FF66,50:00D9FF,70:00FF66,100:000000&height=160&section=footer" width="100%" style="filter: drop-shadow(0 0 12px rgba(0,255,102,0.6)) drop-shadow(0 0 24px rgba(0,217,255,0.4));"/>
-  <div style="position: absolute; color: #00FF66; font-family: 'JetBrains Mono', monospace; font-size: 32px; font-weight: bold; text-shadow: 0 0 10px rgba(0,255,102,0.8), 0 0 20px rgba(0,255,102,0.4); animation: flicker 3s infinite;">> SYSTEM STANDBY // GHOST IN THE MACHINE</div>
+  <div style="position: absolute; color: #00FF66; font-family: 'JetBrains Mono', monospace; font-size: 32px; font-weight: bold; text-shadow: 0 0 10px rgba(0,255,102,0.8), 0 0 20px rgba(0,255,102,0.4);">> SYSTEM STANDBY // GHOST IN THE MACHINE</div>
 </div>
 
-<style>
-@keyframes flicker {
-  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
-  20%, 24%, 55% { opacity: 0.4; }
-}
-</style>
-
 </div>
-
 </div>
