@@ -114,9 +114,9 @@ I'm interested in learning, building projects, and collaborating on meaningful t
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020403,50:07351D,100:020403&height=110&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:000000,25:00FF66,50:00D9FF,75:00FF66,100:000000&height=140&section=footer&text=%3E_%20TRANSMISSION%20ENDED&fontSize=44&fontColor=00FF66&animation=pulse&fontAlignY=50"/>
 
-> SIGNAL TERMINATED // SYSTEM OFFLINE // RECONNECTING...
+> TRANSMISSION ENDED // SYSTEM STANDBY // GHOST IN THE MACHINE
 
 </div>
 
