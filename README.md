@@ -23,6 +23,8 @@ SAHIL KORI — AI & SOFTWARE DEVELOPER
 
 </div>
 
+<br/><br/><br/>
+
 **Education:** B.Sc. Data Science — Second Year, SIWS College, Mumbai  
 **Interests:** Artificial Intelligence · Machine Learning · Data Science · Software Development  
 **Currently Building:** AI-powered applications · Computer vision projects · Modern web experiences  
@@ -30,6 +32,8 @@ SAHIL KORI — AI & SOFTWARE DEVELOPER
 I'm a Data Science student interested in turning ideas into useful software. I enjoy exploring AI, machine learning, computer vision and modern web development while building projects that solve practical problems.
 
 My approach: Learn deeply. Build thoughtfully. Improve continuously.
+
+<br/><br/><br/>
 
 <div align="center">
 
@@ -44,6 +48,8 @@ DATA, AI & DEVELOPMENT TOOLS
 </div>
 
 Technologies shown represent tools and areas I work with or explore. My skills are continuously evolving.
+
+<br/><br/><br/>
 
 <div align="center">
 
@@ -66,12 +72,16 @@ RetinaExplain-AI	Explainable AI project for diabetic retinopathy screening.	AI �
 SportScan AI	Sports analytics and athlete dashboard project.	AI · Data · Web
 KONNECTA	Messaging and social communication platform.	Web Development
 
+<br/><br/><br/>
+
 CURRENT_EXPLORATION
 [01] MACHINE_LEARNING       -> Models, evaluation & prediction
 [02] COMPUTER_VISION        -> Image analysis & visual AI
 [03] DATA_SCIENCE           -> Data analysis & insights
 [04] WEB_DEVELOPMENT        -> Modern interactive applications
 [05] SOFTWARE_ENGINEERING   -> Clean code & practical solutions
+
+<br/><br/><br/>
 
 GITHUB_TELEMETRY
 <div align="center">
@@ -83,6 +93,8 @@ GITHUB_TELEMETRY
 
 </div>
 
+<br/><br/><br/>
+
 3D_DEVELOPER_LANDSCAPE
 <div align="center">
 > 3D CONTRIBUTION TERRAIN
@@ -90,12 +102,16 @@ GITHUB_TELEMETRY
 
 </div>
 
+<br/><br/><br/>
+
 CONTRIBUTION_MATRIX
 <div align="center">
 
 <picture>   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake-dark.svg"/>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake.svg"/>   <img src="https://raw.githubusercontent.com/kunalkori2010-lang/kunalkori2010-lang/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/> </picture>
 
 </div>
+
+<br/><br/><br/>
 
 CONNECT_PROTOCOL
 <div align="center">
